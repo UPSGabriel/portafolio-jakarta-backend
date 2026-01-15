@@ -51,7 +51,7 @@ public class Demo {
             System.out.println("   -> Creando Usuario Daniel...");
             Persona p = new Persona();
             p.setCedula(cedulaDaniel);
-            p.setNombre("Daniel Pacheco");
+            p.setNombre("Daniel Nuevo");
             p.setDireccion("Gualaceo");
             
             p.addProyecto(new Proyecto(100, "Sistema Portafolio Web", p));
